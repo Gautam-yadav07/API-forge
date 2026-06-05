@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="forgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#0b0f19" />
+  <path d="M 150 180 Q 256 100 362 180" fill="none" stroke="url(#forgeGrad)" stroke-width="8" opacity="0.4" stroke-dasharray="10 15" />
+  <path d="M 120 220 Q 256 120 392 220" fill="none" stroke="url(#forgeGrad)" stroke-width="12" opacity="0.6" stroke-dasharray="5 10" />
+  <path d="M 140 380 L 372 380 Q 372 340 340 320 L 380 260 L 380 220 L 180 220 Q 100 240 100 280 Q 100 320 180 320 Q 140 340 140 380 Z" fill="url(#forgeGrad)" filter="url(#glow)" />
+  <path d="M 220 140 L 190 170 L 220 200" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 292 140 L 322 170 L 292 200" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 270 130 L 242 210" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" />
+</svg>
